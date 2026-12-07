@@ -1,0 +1,121 @@
+config,dataset,gt_term,attainable,recovered_frac
+B0,BC,Cell cycle,True,1.0
+B0,BC,p53 signaling pathway,False,0.0
+B0,BC,Oocyte meiosis,True,0.0
+B0,BC,cell division,True,1.0
+B0,BC,mitotic nuclear division,True,0.4
+B0,BP,leukocyte transendothelial migration,False,0.0
+B0,BP,neutrophil degranulation,True,1.0
+B0,BP,MyD88-dependent signaling pathway,False,0.0
+B0,GC,PI3K-Akt signaling pathway,False,0.2
+B0,GC,Focal adhesion,False,1.0
+B0,GC,ECM-receptor interaction,True,1.0
+B0,HCM,Hypertrophic cardiomyopathy,False,0.6
+B0,HCM,Cardiac muscle contraction,False,1.0
+B0,HCM,Adrenergic signaling in cardiomyocytes,False,0.0
+B0,MN,B cell activation,False,0.0
+B0,MN,NF-kappa B signaling pathway,False,0.0
+B0,MN,TNF signaling pathway,False,0.0
+B0,MN,Toll-like receptor signaling pathway,False,0.0
+B0,PAD,inflammatory response,True,1.0
+B0,PAD,cytokine-cytokine receptor interaction,False,0.0
+B0,PAD,MAPK signaling pathway,False,0.8
+B0,PAD,Toll-like receptor signaling pathway,True,1.0
+B0,PAD,apoptosis,True,1.0
+B0,PAD,signal transduction,True,0.0
+B0,PD1,Th1 and Th2 cell differentiation,True,1.0
+B0,PD1,T cell receptor signaling pathway,True,1.0
+B0,PD1,chemokine signaling pathway,False,0.0
+B0,UV,interferon-gamma-mediated signaling pathway,True,1.0
+B0,UV,antigen processing and presentation,False,0.0
+B0,UV,response to virus,False,0.6
+B0-nc,BC,Cell cycle,True,1.0
+B0-nc,BC,p53 signaling pathway,False,0.0
+B0-nc,BC,Oocyte meiosis,True,0.0
+B0-nc,BC,cell division,True,1.0
+B0-nc,BC,mitotic nuclear division,True,0.3333333333333333
+B0-nc,BP,leukocyte transendothelial migration,False,0.0
+B0-nc,BP,neutrophil degranulation,True,1.0
+B0-nc,BP,MyD88-dependent signaling pathway,False,0.0
+B0-nc,GC,PI3K-Akt signaling pathway,False,0.0
+B0-nc,GC,Focal adhesion,False,0.0
+B0-nc,GC,ECM-receptor interaction,True,1.0
+B0-nc,HCM,Hypertrophic cardiomyopathy,False,0.0
+B0-nc,HCM,Cardiac muscle contraction,False,0.6666666666666666
+B0-nc,HCM,Adrenergic signaling in cardiomyocytes,False,0.0
+B0-nc,MN,B cell activation,False,0.0
+B0-nc,MN,NF-kappa B signaling pathway,False,0.0
+B0-nc,MN,TNF signaling pathway,False,0.0
+B0-nc,MN,Toll-like receptor signaling pathway,False,0.0
+B0-nc,PAD,inflammatory response,True,1.0
+B0-nc,PAD,cytokine-cytokine receptor interaction,False,0.0
+B0-nc,PAD,MAPK signaling pathway,False,0.6666666666666666
+B0-nc,PAD,Toll-like receptor signaling pathway,True,1.0
+B0-nc,PAD,apoptosis,True,1.0
+B0-nc,PAD,signal transduction,True,0.0
+B0-nc,PD1,Th1 and Th2 cell differentiation,True,1.0
+B0-nc,PD1,T cell receptor signaling pathway,True,1.0
+B0-nc,PD1,chemokine signaling pathway,False,0.0
+B0-nc,UV,interferon-gamma-mediated signaling pathway,True,0.6666666666666666
+B0-nc,UV,antigen processing and presentation,False,0.0
+B0-nc,UV,response to virus,False,0.0
+P,BC,Cell cycle,True,1.0
+P,BC,p53 signaling pathway,False,0.0
+P,BC,Oocyte meiosis,True,0.0
+P,BC,cell division,True,1.0
+P,BC,mitotic nuclear division,True,0.0
+P,BP,leukocyte transendothelial migration,False,0.0
+P,BP,neutrophil degranulation,True,1.0
+P,BP,MyD88-dependent signaling pathway,False,0.0
+P,GC,PI3K-Akt signaling pathway,False,0.0
+P,GC,Focal adhesion,False,0.0
+P,GC,ECM-receptor interaction,True,1.0
+P,HCM,Hypertrophic cardiomyopathy,False,0.0
+P,HCM,Cardiac muscle contraction,False,0.0
+P,HCM,Adrenergic signaling in cardiomyocytes,False,0.0
+P,MN,B cell activation,False,0.0
+P,MN,NF-kappa B signaling pathway,False,0.0
+P,MN,TNF signaling pathway,False,0.0
+P,MN,Toll-like receptor signaling pathway,False,0.0
+P,PAD,inflammatory response,True,1.0
+P,PAD,cytokine-cytokine receptor interaction,False,0.0
+P,PAD,MAPK signaling pathway,False,0.0
+P,PAD,Toll-like receptor signaling pathway,True,0.0
+P,PAD,apoptosis,True,1.0
+P,PAD,signal transduction,True,0.0
+P,PD1,Th1 and Th2 cell differentiation,True,1.0
+P,PD1,T cell receptor signaling pathway,True,0.0
+P,PD1,chemokine signaling pathway,False,0.0
+P,UV,interferon-gamma-mediated signaling pathway,True,1.0
+P,UV,antigen processing and presentation,False,0.0
+P,UV,response to virus,False,0.0
+A-full,BC,Cell cycle,True,1.0
+A-full,BC,p53 signaling pathway,False,0.0
+A-full,BC,Oocyte meiosis,True,0.0
+A-full,BC,cell division,True,0.4
+A-full,BC,mitotic nuclear division,True,0.0
+A-full,BP,leukocyte transendothelial migration,False,0.0
+A-full,BP,neutrophil degranulation,True,1.0
+A-full,BP,MyD88-dependent signaling pathway,False,0.0
+A-full,GC,PI3K-Akt signaling pathway,False,0.0
+A-full,GC,Focal adhesion,False,0.0
+A-full,GC,ECM-receptor interaction,True,1.0
+A-full,HCM,Hypertrophic cardiomyopathy,False,0.0
+A-full,HCM,Cardiac muscle contraction,False,1.0
+A-full,HCM,Adrenergic signaling in cardiomyocytes,False,0.0
+A-full,MN,B cell activation,False,0.0
+A-full,MN,NF-kappa B signaling pathway,False,0.0
+A-full,MN,TNF signaling pathway,False,0.0
+A-full,MN,Toll-like receptor signaling pathway,False,0.0
+A-full,PAD,inflammatory response,True,1.0
+A-full,PAD,cytokine-cytokine receptor interaction,False,0.0
+A-full,PAD,MAPK signaling pathway,False,0.0
+A-full,PAD,Toll-like receptor signaling pathway,True,0.8
+A-full,PAD,apoptosis,True,0.0
+A-full,PAD,signal transduction,True,0.0
+A-full,PD1,Th1 and Th2 cell differentiation,True,1.0
+A-full,PD1,T cell receptor signaling pathway,True,0.6
+A-full,PD1,chemokine signaling pathway,False,0.0
+A-full,UV,interferon-gamma-mediated signaling pathway,True,1.0
+A-full,UV,antigen processing and presentation,False,0.0
+A-full,UV,response to virus,False,0.0

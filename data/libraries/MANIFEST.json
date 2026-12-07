@@ -1,0 +1,46 @@
+{
+ "downloaded_at": "2026-11-25 17:19:46",
+ "files": {
+  "hgnc_complete_set.txt": {
+   "bytes": 17037207,
+   "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt"
+  },
+  "KEGG_2021_Human.gmt": {
+   "n_terms": 320,
+   "n_genes": 8078
+  },
+  "Reactome_2022.gmt": {
+   "n_terms": 1816,
+   "n_genes": 10488
+  },
+  "GO_Biological_Process_2023.gmt": {
+   "n_terms": 5406,
+   "n_genes": 14697
+  },
+  "WikiPathway_2023_Human.gmt": {
+   "n_terms": 801,
+   "n_genes": 8044
+  },
+  "MSigDB_Hallmark_2020.gmt": {
+   "n_terms": 50,
+   "n_genes": 4383
+  },
+  "ChEA_2022.gmt": {
+   "n_terms": 684,
+   "n_genes": 18066
+  },
+  "TRRUST_Transcription_Factors_2019.gmt": {
+   "n_terms": 571,
+   "n_genes": 3264
+  },
+  "ReactomePathwaysRelation.txt": {
+   "bytes": 635604,
+   "url": "https://reactome.org/download/current/ReactomePathwaysRelation.txt"
+  },
+  "ReactomePathways.txt": {
+   "bytes": 1596703,
+   "url": "https://reactome.org/download/current/ReactomePathways.txt"
+  }
+ },
+ "reactome_release": "98"
+}

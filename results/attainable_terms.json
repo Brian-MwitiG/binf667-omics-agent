@@ -1,0 +1,29 @@
+{
+ "BC": [
+  "Cell cycle",
+  "Oocyte meiosis",
+  "cell division",
+  "mitotic nuclear division"
+ ],
+ "BP": [
+  "neutrophil degranulation"
+ ],
+ "GC": [
+  "ECM-receptor interaction"
+ ],
+ "HCM": [],
+ "MN": [],
+ "PAD": [
+  "Toll-like receptor signaling pathway",
+  "apoptosis",
+  "inflammatory response",
+  "signal transduction"
+ ],
+ "PD1": [
+  "T cell receptor signaling pathway",
+  "Th1 and Th2 cell differentiation"
+ ],
+ "UV": [
+  "interferon-gamma-mediated signaling pathway"
+ ]
+}

@@ -1,0 +1,7 @@
+tool,calls,calls_per_run
+run_enrichr,40,1.0
+run_reactome,40,1.0
+submit_answer,40,1.0
+get_regulator_evidence,37,0.925
+get_pathway_genes,23,0.575
+map_identifiers,10,0.25

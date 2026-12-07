@@ -1,0 +1,9 @@
+dataset,n_gt,recovered_A-full,recovered_B0,gained,lost,n_gained,n_lost
+BC,5,1,2,,cell division,0,1
+BP,3,1,1,,,0,0
+GC,3,1,2,,Focal adhesion,0,1
+HCM,3,1,2,,Hypertrophic cardiomyopathy,0,1
+MN,4,0,0,,,0,0
+PAD,6,2,4,,MAPK signaling pathway; apoptosis,0,2
+PD1,3,2,2,,,0,0
+UV,3,1,2,,response to virus,0,1

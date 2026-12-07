@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+cache/
+runs/_notebook/
+runs_dryrun/
+~$*

@@ -1,0 +1,8 @@
+hgnc_id	symbol	name	status	alias_symbol	prev_symbol	ensembl_gene_id
+HGNC:1722	CDK1	cyclin dependent kinase 1	Approved	CDC28A	CDC2	ENSG00000170312
+HGNC:1579	CCNB1	cyclin B1	Approved			ENSG00000134057
+HGNC:1148	BUB1	BUB1 mitotic checkpoint	Approved	BUB1L|hBUB1		ENSG00000169679
+HGNC:3778	FN1	fibronectin 1	Approved	FINC|AMBX		ENSG00000115414
+HGNC:1717	SEPTIN7	septin 7	Approved		SEPT7	ENSG00000122545
+HGNC:9999	GENEA	test gene A	Approved	AMBX		
+HGNC:8888	OLDGENE	withdrawn	Entry Withdrawn			ENSG00000999999

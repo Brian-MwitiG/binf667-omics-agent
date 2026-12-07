@@ -1,0 +1,1 @@
+{"ts": 1795875036.4172544, "run_id": "20261128-091036-c22664", "dataset": "UV", "arm": "agent", "config": "A-full-E", "step": 0, "event": "start", "tools": ["map_identifiers", "run_reactome", "get_pathway_genes", "get_regulator_evidence"], "k": 10, "max_tool_calls": 12}
